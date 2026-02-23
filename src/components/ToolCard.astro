@@ -1,0 +1,62 @@
+---
+const { name, description, url, isExternal } = Astro.props;
+---
+
+<a href={url} class="tool-card" target={isExternal ? "_blank" : "_self"} rel={isExternal ? "noopener noreferrer" : ""}>
+  <div class="tool-content">
+    <h4>{name}</h4>
+    <p>{description}</p>
+  </div>
+  <div class="tool-arrow">
+    {isExternal ? "↗" : "→"}
+  </div>
+</a>
+
+<style>
+  .tool-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.25rem;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    color: var(--text-main);
+    transition: var(--transition);
+  }
+
+  .tool-card:hover {
+    border-color: var(--accent-color);
+    box-shadow: var(--shadow-md);
+    background-color: #f8fafc;
+  }
+  
+  .tool-content {
+    flex: 1;
+    padding-right: 1rem;
+  }
+
+  h4 {
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+    color: var(--primary-color);
+  }
+
+  p {
+    font-size: 0.875rem;
+    color: var(--text-light);
+    margin: 0;
+  }
+
+  .tool-arrow {
+    color: var(--text-light);
+    font-weight: bold;
+    font-size: 1.2rem;
+    transition: var(--transition);
+  }
+
+  .tool-card:hover .tool-arrow {
+    color: var(--accent-color);
+    transform: translateX(4px);
+  }
+</style>

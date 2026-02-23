@@ -1,0 +1,236 @@
+---
+---
+
+<nav class="navbar">
+  <div class="container nav-container">
+    <a href="/" class="brand">
+      <span class="logo">AC</span>
+      <span class="company-name">Aganitha Cognitive Solutions</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/home">Home</a></li>
+      <li class="dropdown">
+        <button class="dropbtn">Company <span>▼</span></button>
+        <div class="dropdown-content">
+          <a href="/company">Overview</a>
+          <a href="/achievements">Achievements</a>
+        </div>
+      </li>
+      <li class="dropdown">
+        <button class="dropbtn">Policies <span>▼</span></button>
+        <div class="dropdown-content">
+          <a href="/policies">All Policies</a>
+          <a href="/policies/leave-policy">Leave Policy</a>
+          <a href="/policies/work-hours">Work Hours</a>
+          <a href="/policies/security">Security Policy</a>
+        </div>
+      </li>
+      <li><a href="/tools">Tools</a></li>
+      <li><a href="/help" class="btn btn-primary btn-sm">Help</a></li>
+    </ul>
+    
+    <button class="mobile-menu-btn" aria-label="Toggle Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>
+
+<script>
+  // Simple mobile menu toggle
+  const mobileBtn = document.querySelector('.mobile-menu-btn');
+  const navLinks = document.querySelector('.nav-links');
+  
+  mobileBtn?.addEventListener('click', () => {
+    navLinks?.classList.toggle('show');
+    mobileBtn.classList.toggle('active');
+  });
+</script>
+
+<style>
+  .navbar {
+    background-color: var(--card-bg);
+    border-bottom: 1px solid var(--border-color);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: var(--shadow-sm);
+  }
+  
+  .nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+  }
+  
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: var(--primary-color);
+    font-weight: 700;
+  }
+  
+  .logo {
+    background: linear-gradient(135deg, var(--accent-color), #3b82f6);
+    color: white;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-md);
+    font-size: 1.125rem;
+    font-weight: bold;
+  }
+  
+  .company-name {
+    font-size: 1.125rem;
+  }
+  
+  .nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .nav-links a, .nav-links button {
+    color: var(--secondary-color);
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 0.5rem;
+  }
+  
+  .nav-links a:hover, .nav-links button:hover {
+    color: var(--accent-color);
+  }
+  
+  .dropdown {
+    position: relative;
+    display: inline-block;
+  }
+  
+  .dropbtn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-family: inherit;
+  }
+  
+  .dropbtn span {
+    font-size: 0.6rem;
+  }
+  
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: var(--card-bg);
+    min-width: 200px;
+    box-shadow: var(--shadow-lg);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-color);
+    z-index: 1;
+    top: 100%;
+    left: 0;
+    padding: 0.5rem 0;
+  }
+  
+  .dropdown:hover .dropdown-content {
+    display: block;
+    animation: fadeIn 0.2s ease;
+  }
+  
+  .dropdown-content a {
+    color: var(--text-main);
+    padding: 0.5rem 1rem;
+    display: block;
+    border-radius: 0;
+  }
+  
+  .dropdown-content a:hover {
+    background-color: var(--bg-color);
+    color: var(--accent-color);
+  }
+  
+  .btn-sm {
+    padding: 0.4rem 1rem !important;
+    color: white !important;
+    border-radius: var(--radius-full);
+  }
+  
+  .btn-sm:hover {
+    color: white !important;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  .mobile-menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    padding: 0.5rem;
+  }
+  
+  .mobile-menu-btn span {
+    display: block;
+    width: 25px;
+    height: 2px;
+    background-color: var(--primary-color);
+    transition: var(--transition);
+  }
+  
+  @media (max-width: 768px) {
+    .company-name { display: none; }
+    
+    .mobile-menu-btn { display: flex; }
+    
+    .nav-links {
+      display: none;
+      position: absolute;
+      top: 70px;
+      left: 0;
+      right: 0;
+      background-color: var(--card-bg);
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 1rem;
+      border-bottom: 1px solid var(--border-color);
+      box-shadow: var(--shadow-md);
+    }
+    
+    .nav-links.show {
+      display: flex;
+    }
+    
+    .dropdown .dropdown-content {
+      position: static;
+      display: none; /* simple implementation for mobile */
+      box-shadow: none;
+      border: none;
+      padding-left: 1rem;
+      width: 100%;
+    }
+    
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+    
+    .dropbtn {
+      padding-left: 0.5rem;
+    }
+  }
+</style>

@@ -1,0 +1,97 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Security & Data Privacy | Aganitha">
+  <div class="page-header">
+    <div class="container">
+      <h1>Security & Data Privacy</h1>
+      <p>Critical guidelines for protecting company and client data.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container prose">
+      <div class="callout callout-warning mb-8">
+        <strong>Zero Tolerance Policy:</strong> Handling sensitive biological data and client IP requires strict 
+        adherence to these policies. Violations of data security protocols may result in disciplinary action.
+      </div>
+
+      <h2>1. Information Classification</h2>
+      <p>
+        All data at Aganitha is classified into three categories. You must handle data according to its classification:
+      </p>
+      <ul>
+        <li><strong>Public:</strong> Information cleared for external release (e.g., website content, published papers).</li>
+        <li><strong>Internal:</strong> General company communications, internal tools, and company policies. Cannot be shared externally.</li>
+        <li><strong>Confidential/Restricted:</strong> Client data, genomic sequences, proprietary algorithms, financial data, and PII. 
+        Requires strict access controls.</li>
+      </ul>
+
+      <h2>2. Device Security</h2>
+      <p>
+        Your company-issued laptop is your primary tool. Maintaining its security is your responsibility.
+      </p>
+      <ul>
+        <li>Do not disable installed security software (MDM, Antivirus, Endpoint Protection).</li>
+        <li>Lock your screen whenever you step away from your device (Win+L / Cmd+Ctrl+Q).</li>
+        <li>Do not connect unauthorized USB drives or external storage to company laptops.</li>
+        <li>Report lost or stolen devices to IT Support immediately.</li>
+      </ul>
+
+      <h2>3. Network & Access</h2>
+      <h3>Password Policy</h3>
+      <ul>
+        <li>Use strong, unique passwords for all accounts.</li>
+        <li>Multi-Factor Authentication (MFA) is mandatory for all core systems (Email, Cloud Providers, VPN).</li>
+        <li>Do not share passwords or access tokens with colleagues.</li>
+      </ul>
+
+      <h3>Remote Access</h3>
+      <p>
+        When working remotely, ensure you are on a secure network. Use the company VPN when accessing 
+        internal staging environments or sensitive cloud resources from public Wi-Fi.
+      </p>
+
+      <h2>4. Handling Client Data</h2>
+      <p>
+        As a BioPharma solutions provider, we often handle highly sensitive data, sometimes subject to regulations like HIPAA or GDPR.
+      </p>
+      <ul>
+        <li>Never download client data to your local machine unless explicitly required and authorized by the project architecture.</li>
+        <li>Use secure, approved channels (e.g., secure SFTP, authenticated cloud buckets) for data transfer.</li>
+        <li>Never share client names or project details publicly or on social media without prior PR clearance.</li>
+      </ul>
+
+      <h2>5. Incident Reporting</h2>
+      <p>
+        If you suspect a security breach, phishing attempt, or accidental data exposure, report it immediately to the Security team.
+      </p>
+      <div class="callout callout-info">
+        <strong>Report an Incident:</strong> Email <a href="mailto:security@aganitha.ai">security@aganitha.ai</a> or 
+        use the priority IT ticket system if urgent.
+      </div>
+
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-header {
+    background-color: var(--card-bg);
+    border-bottom: 1px solid var(--border-color);
+    padding: 3rem 0;
+  }
+  
+  .page-header h1 {
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .page-header p {
+    color: var(--text-light);
+    font-size: 1.125rem;
+    margin: 0;
+  }
+</style>

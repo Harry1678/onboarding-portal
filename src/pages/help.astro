@@ -1,0 +1,162 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Help & Support | Aganitha">
+  <div class="page-header">
+    <div class="container">
+      <h1>Help & Support</h1>
+      <p>Find the right contact for your needs.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      
+      <div class="grid grid-cols-2">
+        <div class="support-card">
+          <div class="icon">💻</div>
+          <h3>IT Support</h3>
+          <p>For hardware issues, software access, network problems, and password resets.</p>
+          <div class="contact-methods">
+            <a href="mailto:it-support@aganitha.ai" class="btn btn-primary">Email IT</a>
+            <a href="https://helpdesk.aganitha.ai" target="_blank" class="btn btn-outline">Raise Ticket</a>
+          </div>
+        </div>
+
+        <div class="support-card">
+          <div class="icon">👥</div>
+          <h3>HR & Operations</h3>
+          <p>For payroll, benefits, leave policies, and general onboarding questions.</p>
+          <div class="contact-methods">
+            <a href="mailto:hr@aganitha.ai" class="btn btn-primary">Email HR</a>
+          </div>
+        </div>
+
+        <div class="support-card">
+          <div class="icon">🏢</div>
+          <h3>Facilities & Admin</h3>
+          <p>For office access cards, seating, parking, and workplace concerns.</p>
+          <div class="contact-methods">
+            <a href="mailto:admin@aganitha.ai" class="btn btn-primary">Email Admin</a>
+          </div>
+        </div>
+
+        <div class="support-card">
+          <div class="icon">🛡️</div>
+          <h3>Security Incident</h3>
+          <p>To report phishing, lost devices, or data breaches immediately.</p>
+          <div class="contact-methods">
+            <a href="mailto:security@aganitha.ai" class="btn btn-primary" style="background-color: var(--danger-color); border-color: var(--danger-color);">Report Incident</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-section mt-8">
+        <h2 class="mb-4 text-center">Frequently Asked Questions</h2>
+        
+        <div class="faq-item">
+          <h4>Who is my Onboarding Buddy?</h4>
+          <p>Your manager will introduce your assigned onboarding buddy within your first two days. They are your go-to person for day-to-day cultural and project-related questions.</p>
+        </div>
+        
+        <div class="faq-item">
+          <h4>How do I request specific software not on my laptop?</h4>
+          <p>Raise an IT Helpdesk ticket with manager approval for any non-standard software installations.</p>
+        </div>
+
+        <div class="faq-item">
+          <h4>When will I receive my first paycheck?</h4>
+          <p>Salaries are credited on the last working day of every month. Ensure your bank details in Darwinbox are updated by the 20th.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-header {
+    background-color: var(--card-bg);
+    border-bottom: 1px solid var(--border-color);
+    padding: 3rem 0;
+  }
+  
+  .page-header h1 {
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .page-header p {
+    color: var(--text-light);
+    font-size: 1.125rem;
+    margin: 0;
+  }
+
+  .support-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .support-card .icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+  }
+
+  .support-card h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.25rem;
+  }
+
+  .support-card p {
+    color: var(--text-light);
+    margin-bottom: 1.5rem;
+    min-height: 3em;
+  }
+
+  .contact-methods {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .faq-section {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 2rem;
+    border-top: 1px solid var(--border-color);
+  }
+
+  .faq-item {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    margin-bottom: 1rem;
+    border: 1px solid var(--border-color);
+  }
+
+  .faq-item h4 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+    font-size: 1.1rem;
+  }
+
+  .faq-item p {
+    margin: 0;
+    color: var(--text-light);
+  }
+
+  @media (max-width: 600px) {
+    .contact-methods {
+      flex-direction: column;
+    }
+  }
+</style>

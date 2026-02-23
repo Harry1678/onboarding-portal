@@ -1,0 +1,118 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Company Overview | Aganitha">
+  <div class="page-header">
+    <div class="container">
+      <h1>Company Overview</h1>
+      <p>Integrating Science, Data, and Analytics for BioPharma R&D.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container prose">
+      <h2>Who We Are</h2>
+      <p>
+        Aganitha is a new generation in-silico solutions company. We integrate high-throughput sequencing,
+        structure biology, and chemoinformatics with advanced data science and cloud computing to accelerate
+        drug discovery and development.
+      </p>
+
+      <h2>Our Mission</h2>
+      <p>
+        To partner with global biopharma companies to solve complex R&D challenges through computational
+        innovation, reducing the time and cost to bring new therapeutics to market.
+      </p>
+      
+      <h2>Core Domains</h2>
+      <div class="domain-grid mt-4 mb-8">
+        <div class="domain-item">
+          <div class="domain-icon">🧬</div>
+          <h4>Genomics & Multi-omics</h4>
+        </div>
+        <div class="domain-item">
+          <div class="domain-icon">🧪</div>
+          <h4>Chemoinformatics</h4>
+        </div>
+        <div class="domain-item">
+          <div class="domain-icon">🖥️</div>
+          <h4>In-silico Modeling</h4>
+        </div>
+        <div class="domain-item">
+          <div class="domain-icon">☁️</div>
+          <h4>Cloud & Data Ops</h4>
+        </div>
+      </div>
+
+      <h2>Leadership Team</h2>
+      <p>
+        Aganitha was founded by a team of industry veterans bridging the gap between deep biology/chemistry
+        and modern computational scale.
+      </p>
+      <div class="callout callout-info mt-4">
+        <strong>Did you know?</strong> "Aganitha" is derived from Sanskrit, meaning "countless" or "uncountable,"
+        reflecting our scale-first approach to solving biological problems.
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 4rem 0;
+    text-align: center;
+  }
+  
+  .page-header h1 {
+    color: white;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .page-header p {
+    color: #cbd5e1;
+    font-size: 1.125rem;
+    margin: 0;
+  }
+  
+  .domain-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+  
+  .domain-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+  }
+  
+  .domain-icon {
+    font-size: 2rem;
+    background: #f1f5f9;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-md);
+  }
+  
+  .domain-item h4 {
+    margin: 0;
+    color: var(--text-main);
+  }
+  
+  @media (max-width: 600px) {
+    .domain-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

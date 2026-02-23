@@ -1,0 +1,124 @@
+---
+const year = new Date().getFullYear();
+---
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-wrap">
+          <span class="logo">AC</span>
+          <span class="company-name">Aganitha Cognitive Solutions</span>
+        </div>
+        <p class="company-desc">Integrating Science, Data, and Analytics for BioPharma R&D.</p>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="/home">Dashboard</a></li>
+          <li><a href="/company">Company Info</a></li>
+          <li><a href="/policies">Policies</a></li>
+          <li><a href="/tools">Tools</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="/help">Help Center</a></li>
+          <li><a href="/hr-portal-guide">HR Guide</a></li>
+          <li><a href="/office-info">Offices</a></li>
+          <li><a href="mailto:it-support@aganitha.ai">IT Support</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; {year} Aganitha Cognitive Solutions. Internal use only.</p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 4rem 0 0 0;
+    margin-top: auto;
+  }
+  
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 3rem;
+    padding-bottom: 3rem;
+  }
+  
+  .footer-brand .logo-wrap {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+  }
+  
+  .footer-brand .logo {
+    background: white;
+    color: var(--accent-color);
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+  }
+  
+  .company-desc {
+    color: #94a3b8;
+    font-size: 0.95rem;
+    max-width: 300px;
+  }
+  
+  .footer-links h4 {
+    color: white;
+    font-size: 1.1rem;
+    margin-bottom: 1.25rem;
+  }
+  
+  .footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .footer-links li {
+    margin-bottom: 0.75rem;
+  }
+  
+  .footer-links a {
+    color: #94a3b8;
+    font-size: 0.95rem;
+  }
+  
+  .footer-links a:hover {
+    color: white;
+  }
+  
+  .footer-bottom {
+    border-top: 1px solid #334155;
+    padding: 1.5rem 0;
+    text-align: center;
+    color: #64748b;
+    font-size: 0.875rem;
+  }
+  
+  @media (max-width: 768px) {
+    .footer-grid {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+  }
+</style>

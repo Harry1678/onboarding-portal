@@ -1,0 +1,233 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Welcome | Aganitha Onboarding portal">
+  <section class="hero overlay">
+    <div class="container hero-content text-center">
+      <span class="badge badge-blue mb-4">Welcome to the Team</span>
+      <h1 class="hero-title">Welcome to Aganitha Cognitive Solutions</h1>
+      <p class="hero-subtitle">Integrating Science, Data, and Analytics for BioPharma R&D.</p>
+      <div class="mt-8">
+        <a href="/home" class="btn btn-primary hero-btn">Go to Dashboard</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-light">
+    <div class="container">
+      <div class="snapshot-grid">
+        <div class="snapshot-card">
+          <div class="snapshot-value">2017</div>
+          <div class="snapshot-label">Founded</div>
+        </div>
+        <div class="snapshot-card">
+          <div class="snapshot-value">150+</div>
+          <div class="snapshot-label">Employees</div>
+        </div>
+         <div class="snapshot-card">
+          <div class="snapshot-value">Top 20</div>
+          <div class="snapshot-label">Global Pharma Clients</div>
+        </div>
+        <div class="snapshot-card">
+          <div class="snapshot-value">BioPharma</div>
+          <div class="snapshot-label">Domain Focus</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="text-center mb-8">
+        <h2>Our Culture & Values</h2>
+        <p style="color: var(--text-light); max-width: 600px; margin: 0 auto; margin-top: 1rem;">
+          At Aganitha, we build solutions at the intersection of biology, chemistry, and computation.
+        </p>
+      </div>
+      
+      <div class="grid grid-cols-3">
+        <div class="culture-card">
+          <div class="icon">🔬</div>
+          <h3>Scientific Rigor</h3>
+          <p>We approach every problem with deep scientific understanding and analytical precision.</p>
+        </div>
+        <div class="culture-card">
+          <div class="icon">🚀</div>
+          <h3>Innovation</h3>
+          <p>We continuously explore new computational methods to accelerate drug discovery.</p>
+        </div>
+        <div class="culture-card">
+          <div class="icon">🤝</div>
+          <h3>Collaboration</h3>
+          <p>We work in cross-functional teams of biologists, chemists, and software engineers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background-color: var(--primary-color); color: white;">
+    <div class="container">
+      <div class="text-center mb-8">
+        <h2 style="color: white;">Global Presence</h2>
+      </div>
+      <div class="grid grid-cols-4">
+        <div class="location-card">
+          <h3>Hyderabad (HQ)</h3>
+          <p>India</p>
+        </div>
+        <div class="location-card">
+          <h3>Jubilee Hills</h3>
+          <p>Hyderabad, India</p>
+        </div>
+        <div class="location-card">
+          <h3>Chennai</h3>
+          <p>India</p>
+        </div>
+        <div class="location-card">
+          <h3>San Jose</h3>
+          <p>California, USA</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+    color: white;
+    padding: 6rem 0;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: radial-gradient(circle at top right, rgba(37, 99, 235, 0.2) 0%, transparent 40%);
+  }
+  
+  .hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  .hero-title {
+    color: white;
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.02em;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.25rem;
+    color: #cbd5e1;
+    max-width: 80%;
+    margin: 0 auto;
+  }
+  
+  .hero-btn {
+    padding: 1rem 2.5rem;
+    font-size: 1.125rem;
+    box-shadow: 0 4px 14px 0 rgba(37, 99, 235, 0.39);
+  }
+
+  .bg-light {
+    background-color: white;
+    border-bottom: 1px solid var(--border-color);
+    padding: 3rem 0;
+  }
+  
+  .snapshot-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    text-align: center;
+  }
+  
+  .snapshot-card {
+    padding: 1.5rem;
+  }
+  
+  .snapshot-value {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--accent-color);
+    margin-bottom: 0.5rem;
+  }
+  
+  .snapshot-label {
+    color: var(--text-light);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-size: 0.875rem;
+  }
+  
+  .culture-card {
+    background: white;
+    padding: 2rem;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-color);
+    text-align: center;
+    transition: var(--transition);
+  }
+  
+  .culture-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+    border-color: #cbd5e1;
+  }
+  
+  .culture-card .icon {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .culture-card h3 {
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+  }
+
+  .culture-card p {
+    color: var(--text-light);
+    font-size: 0.95rem;
+  }
+
+  .location-card {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    text-align: center;
+    backdrop-filter: blur(10px);
+  }
+
+  .location-card h3 {
+    color: white;
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .location-card p {
+    color: #94a3b8;
+    margin: 0;
+    font-size: 0.9rem;
+  }
+  
+  @media (max-width: 768px) {
+    .hero-title { font-size: 2.5rem; }
+    .hero-subtitle { font-size: 1.125rem; max-width: 100%; }
+    .snapshot-grid { grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+    .grid-cols-4 { grid-template-columns: repeat(2, 1fr); }
+  }
+  
+  @media (max-width: 480px) {
+    .snapshot-grid { grid-template-columns: 1fr; }
+    .grid-cols-4 { grid-template-columns: 1fr; }
+  }
+</style>

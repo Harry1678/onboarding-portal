@@ -1,0 +1,63 @@
+---
+const { title, description, href, icon = "→", badge } = Astro.props;
+---
+
+<a href={href} class="section-card">
+  <div class="card-header">
+    <div class="card-icon">{icon}</div>
+    {badge && <span class={`badge ${badge.color}`}>{badge.text}</span>}
+  </div>
+  <h3>{title}</h3>
+  <p>{description}</p>
+</a>
+
+<style>
+  .section-card {
+    background-color: var(--card-bg);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    color: var(--text-main);
+  }
+
+  .section-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+    border-color: #cbd5e1;
+  }
+
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+  }
+
+  .card-icon {
+    font-size: 1.5rem;
+    color: var(--accent-color);
+    background-color: #eff6ff;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-md);
+  }
+
+  h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    margin-bottom: 0;
+    flex-grow: 1;
+  }
+</style>

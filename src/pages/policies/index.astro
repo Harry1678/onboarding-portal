@@ -1,0 +1,68 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SectionCard from '../../components/SectionCard.astro';
+---
+
+<BaseLayout title="Company Policies | Aganitha">
+  <div class="page-header">
+    <div class="container">
+      <h1>Company Policies</h1>
+      <p>Important guidelines, rules, and procedures for all employees.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="callout callout-warning mb-8">
+        <strong>Important:</strong> All employees are required to read and acknowledge these policies as part of their onboarding process.
+      </div>
+      
+      <div class="grid policy-grid">
+        <SectionCard 
+          title="Leave Policy"
+          description="Guidelines around PTO, sick leave, maternity/paternity leave, and holidays."
+          href="/policies/leave-policy"
+          icon="📅"
+        />
+        <SectionCard 
+          title="Work Hours & Remote Work"
+          description="Expectations for core hours, remote work guidelines, and time tracking."
+          href="/policies/work-hours"
+          icon="⏰"
+        />
+        <SectionCard 
+          title="Security & Data Privacy"
+          description="Crucial policies regarding data handling, infosec, and client confidentiality."
+          href="/policies/security"
+          icon="🔒"
+          badge={{ text: "Critical", color: "badge-blue" }}
+        />
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 3rem 0;
+  }
+  
+  .page-header h1 {
+    color: white;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .page-header p {
+    color: #cbd5e1;
+    font-size: 1.125rem;
+    margin: 0;
+  }
+  
+  .policy-grid {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+  }
+</style>

@@ -1,0 +1,166 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Office Information | Aganitha">
+  <div class="page-header">
+    <div class="container">
+      <h1>Office Information</h1>
+      <p>Locations, contact details, and facility information.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-cols-2">
+        
+        <div class="office-card">
+          <div class="card-header">
+            <h3>Hyderabad HQ</h3>
+            <span class="badge badge-blue">Headquarters</span>
+          </div>
+          <div class="card-body">
+            <p><strong>Address:</strong><br>
+            Aganitha Cognitive Solutions Pvt. Ltd.<br>
+            Terminus, 3rd Floor, Survey No. 133,<br>
+            Botanical Garden Rd, Gachibowli,<br>
+            Hyderabad, Telangana 500032
+            </p>
+            <p><strong>Hours:</strong> Mon - Fri, 9:00 AM - 6:00 PM IST</p>
+            <p><strong>Front Desk:</strong> +91 40 1234 5678</p>
+            <div class="amenities">
+              <span>☕ Cafeteria</span>
+              <span>🅿️ Parking</span>
+              <span>💼 Meeting Rooms</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="office-card">
+          <div class="card-header">
+            <h3>Jubilee Hills Hub</h3>
+          </div>
+          <div class="card-body">
+            <p><strong>Address:</strong><br>
+            Aganitha Innovation Hub<br>
+            Road No. 36, Jubilee Hills,<br>
+            Hyderabad, Telangana 500033
+            </p>
+            <p><strong>Hours:</strong> Mon - Fri, 9:30 AM - 6:30 PM IST</p>
+            <p><strong>Contact:</strong> +91 40 8765 4321</p>
+            <div class="amenities">
+              <span>☕ Mini Cafe</span>
+              <span>🚀 Innovation Lab</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="office-card">
+          <div class="card-header">
+            <h3>Chennai Office</h3>
+          </div>
+          <div class="card-body">
+            <p><strong>Address:</strong><br>
+            Aganitha R&D Center<br>
+            Ascendas IT Park, Taramani,<br>
+            Chennai, Tamil Nadu 600113
+            </p>
+            <p><strong>Hours:</strong> Mon - Fri, 9:00 AM - 6:00 PM IST</p>
+            <p><strong>Contact:</strong> +91 44 9876 5432</p>
+            <div class="amenities">
+              <span>☕ Cafeteria</span>
+              <span>🚇 Metro Connected</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="office-card">
+          <div class="card-header">
+            <h3>US Office</h3>
+          </div>
+          <div class="card-body">
+            <p><strong>Address:</strong><br>
+            Aganitha Inc.<br>
+            100 W San Fernando St,<br>
+            San Jose, CA 95113, USA
+            </p>
+            <p><strong>Hours:</strong> Mon - Fri, 9:00 AM - 5:00 PM PST</p>
+            <p><strong>Contact:</strong> +1 (408) 555-0198</p>
+            <div class="amenities">
+              <span>☕ Coffee Bar</span>
+              <span>🤝 Client Hub</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 3rem 0;
+  }
+  
+  .page-header h1 {
+    color: white;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .page-header p {
+    color: #cbd5e1;
+    font-size: 1.125rem;
+    margin: 0;
+  }
+
+  .office-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .card-header {
+    background-color: #f8fafc;
+    border-bottom: 1px solid var(--border-color);
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .card-header h3 {
+    margin: 0;
+    font-size: 1.25rem;
+    color: var(--primary-color);
+  }
+
+  .card-body {
+    padding: 1.5rem;
+    color: var(--text-light);
+  }
+
+  .card-body p {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+  }
+
+  .card-body strong {
+    color: var(--text-main);
+  }
+
+  .amenities {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-color);
+    font-size: 0.875rem;
+    color: var(--text-main);
+  }
+</style>

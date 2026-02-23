@@ -1,0 +1,146 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ToolSearchReact from '../components/ToolSearchReact';
+
+const categories = [
+  {
+    title: "Human Resources & Admin",
+    tools: [
+      { name: "HR Portal (Darwinbox)", description: "Manage leaves, payslips, and personal info.", url: "/hr-portal-guide", isExternal: false },
+      { name: "IT Helpdesk", description: "Raise tickets for hardware/software issues.", url: "https://helpdesk.aganitha.ai", isExternal: true },
+      { name: "Admin Requests", description: "Office seating, supplies, and facility requests.", url: "https://admin.aganitha.ai", isExternal: true },
+    ]
+  },
+  {
+    title: "Communication & Collaboration",
+    tools: [
+      { name: "Microsoft Teams", description: "Primary chat and video conferencing.", url: "https://teams.microsoft.com", isExternal: true },
+      { name: "Outlook Web", description: "Company email and calendar.", url: "https://outlook.office.com", isExternal: true },
+      { name: "Confluence", description: "Internal wiki and project documentation.", url: "https://wiki.aganitha.ai", isExternal: true },
+    ]
+  },
+  {
+    title: "Engineering & Data Platforms",
+    tools: [
+      { name: "GitLab", description: "Source code management and CI/CD.", url: "https://gitlab.aganitha.ai", isExternal: true },
+      { name: "AWS SSO", description: "Single sign-on for AWS accounts.", url: "https://aws.aganitha.ai", isExternal: true },
+      { name: "Jira", description: "Issue and project tracking.", url: "https://jira.aganitha.ai", isExternal: true },
+    ]
+  }
+];
+---
+
+<BaseLayout title="Internal Tools | Aganitha">
+  <div class="page-header">
+    <div class="container">
+      <h1>Internal Tools Directory</h1>
+      <p>Quick access to all the platforms and services you need.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <ToolSearchReact categories={categories} client:load />
+    </div>
+  </section>
+</BaseLayout>
+
+<style is:global>
+  /* Global styles so our React component inherits them properly since scoped CSS won't affect children components in Astro */
+  .page-header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 3rem 0;
+  }
+  
+  .page-header h1 {
+    color: white;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .page-header p {
+    color: #cbd5e1;
+    font-size: 1.125rem;
+    margin: 0;
+  }
+
+  .tools-category h2 {
+    font-size: 1.5rem;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+  }
+  
+  .search-container {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .search-input {
+    width: 100%;
+    padding: 0.875rem 1.5rem;
+    border-radius: var(--radius-full);
+    border: 1px solid var(--border-color);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    box-shadow: var(--shadow-sm);
+    outline: none;
+    transition: var(--transition);
+  }
+  
+  .search-input:focus {
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.3), var(--shadow-md);
+    border-color: var(--accent-color);
+  }
+
+  /* Tool Card CSS moved here to affect the React component */
+  .tool-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.25rem;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    color: var(--text-main);
+    transition: var(--transition);
+    text-decoration: none;
+  }
+
+  .tool-card:hover {
+    border-color: var(--accent-color);
+    box-shadow: var(--shadow-md);
+    background-color: #f8fafc;
+  }
+  
+  .tool-content {
+    flex: 1;
+    padding-right: 1rem;
+  }
+
+  .tool-card h4 {
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+    color: var(--primary-color);
+  }
+
+  .tool-card p {
+    font-size: 0.875rem;
+    color: var(--text-light);
+    margin: 0;
+  }
+
+  .tool-arrow {
+    color: var(--text-light);
+    font-weight: bold;
+    font-size: 1.2rem;
+    transition: var(--transition);
+  }
+
+  .tool-card:hover .tool-arrow {
+    color: var(--accent-color);
+    transform: translateX(4px);
+  }
+</style>
